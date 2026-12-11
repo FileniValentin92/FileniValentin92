@@ -1,8 +1,8 @@
 # Valentin Fileni
 
-**Commercial & Operations Manager who builds AI systems for real businesses.** La Plata, Argentina · English (B2) · Spanish (native)
+**External advisor to the board of a B2B food-service company. I build AI systems for real businesses.** La Plata, Argentina · English (B2) · Spanish (native)
 
-10 years running the commercial and operations side of a B2B food-service company (enterprise accounts like Techint, General Electric, Siemens and YPF). Today I also design and direct production software and AI agents for my own projects. I decide what gets built, how it is checked and when it ships; AI writes most of the code under rules I set.
+10 years in the commercial and operations side of a B2B food-service company (enterprise accounts like Techint, General Electric, Siemens and YPF), today as external advisor to its board. I also design and direct production software and AI agents for my own projects. I decide what gets built, how it is checked and when it ships; AI writes most of the code under rules I set.
 
 ## Case studies
 
